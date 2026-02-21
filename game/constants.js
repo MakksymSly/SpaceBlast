@@ -1,0 +1,14 @@
+export const SHIP_WIDTH = 70;
+export const SHIP_HEIGHT = 70;
+export const SHIP_BOTTOM = 80;
+export const BULLET_WIDTH = 16;
+export const BULLET_HEIGHT = 32;
+export const METEOR_WIDTH = 48;
+export const METEOR_HEIGHT = 48;
+export const COIN_SIZE = 28;
+export const BOOSTER_SIZE = 28;
+export const MULTI_SHOT_DURATION_MS = 30000;
+export const FREEZE_DURATION_MS = 15000;
+export const FAST_SHOT_DURATION_MS = 20000;
+export const FAST_SHOT_INTERVAL_MS = 80;
+export const COIN_MULTIPLIER_DURATION_MS = 30000;
